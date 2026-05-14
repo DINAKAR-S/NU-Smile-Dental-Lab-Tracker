@@ -30,9 +30,11 @@
 <style>
   body { font-family: 'Inter', system-ui, sans-serif; }
   .pill { display:inline-flex; align-items:center; gap:6px; padding:3px 10px; border-radius:9999px; font-size:11px; font-weight:600; letter-spacing:0.01em; }
-  .row-overdue   { background: linear-gradient(90deg, rgba(254,226,226,0.6), transparent); }
-  .row-pending   { background: linear-gradient(90deg, rgba(254,243,199,0.5), transparent); }
-  .row-completed { background: linear-gradient(90deg, rgba(209,250,229,0.45), transparent); }
+  /* Solid full-row tint (Excel-style conditional formatting) — matches client's
+     original screenshots where the WHOLE row is colored end-to-end. */
+  .row-overdue   { background: #FECACA; }  /* rose-200  */
+  .row-pending   { background: #FEF3C7; }  /* amber-100 */
+  .row-completed { background: #D1FAE5; }  /* emerald-100 */
   .kpi-card { transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease; cursor: pointer; }
   .kpi-card:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(15,23,42,.06); }
   .tab-btn[aria-selected="true"] { background:#0EA5E9; color:white; }
@@ -175,7 +177,7 @@
         </tr>
       </thead>
       <tbody>
-        <tr class="row-overdue border-b border-slate-100 hover:bg-rose-50/40 cursor-pointer">
+        <tr class="row-overdue border-b border-slate-100 hover:brightness-95 cursor-pointer">
           <td class="px-4 py-3"><span class="pill bg-rose-100 text-rose-700"><span class="w-1.5 h-1.5 rounded-full bg-rose-500"></span> Overdue</span></td>
           <td class="px-4 py-3 font-medium text-slate-900">John Doe</td>
           <td class="px-4 py-3 text-slate-700">Crown</td>
@@ -186,7 +188,7 @@
           <td class="px-4 py-3 text-slate-400">—</td>
           <td class="px-4 py-3 text-rose-700 text-xs font-medium">17 days at lab</td>
         </tr>
-        <tr class="row-overdue border-b border-slate-100 hover:bg-rose-50/40 cursor-pointer">
+        <tr class="row-overdue border-b border-slate-100 hover:brightness-95 cursor-pointer">
           <td class="px-4 py-3"><span class="pill bg-rose-100 text-rose-700"><span class="w-1.5 h-1.5 rounded-full bg-rose-500"></span> Overdue</span></td>
           <td class="px-4 py-3 font-medium text-slate-900">Karen Miller</td>
           <td class="px-4 py-3 text-slate-700">Bridge</td>
@@ -197,7 +199,7 @@
           <td class="px-4 py-3 text-slate-400">—</td>
           <td class="px-4 py-3 text-rose-700 text-xs font-medium">20 days — call lab</td>
         </tr>
-        <tr class="row-pending border-b border-slate-100 hover:bg-amber-50/40 cursor-pointer">
+        <tr class="row-pending border-b border-slate-100 hover:brightness-95 cursor-pointer">
           <td class="px-4 py-3"><span class="pill bg-amber-100 text-amber-700"><span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span> No Appt</span></td>
           <td class="px-4 py-3 font-medium text-slate-900">Mary Grove</td>
           <td class="px-4 py-3 text-slate-700">Crown</td>
@@ -219,7 +221,7 @@
           <td class="px-4 py-3 text-slate-400">—</td>
           <td class="px-4 py-3 text-slate-500 text-xs">4 days at lab</td>
         </tr>
-        <tr class="row-completed border-b border-slate-100 hover:bg-emerald-50/30 cursor-pointer">
+        <tr class="row-completed border-b border-slate-100 hover:brightness-95 cursor-pointer">
           <td class="px-4 py-3"><span class="pill bg-emerald-100 text-emerald-700"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> Scheduled</span></td>
           <td class="px-4 py-3 font-medium text-slate-900">Mary Smith</td>
           <td class="px-4 py-3 text-slate-700">Crown</td>
@@ -230,7 +232,7 @@
           <td class="px-4 py-3 text-slate-700">May 18, 2026</td>
           <td class="px-4 py-3 text-slate-500 text-xs">Insurance ok</td>
         </tr>
-        <tr class="row-completed border-b border-slate-100 hover:bg-emerald-50/30 cursor-pointer">
+        <tr class="row-completed border-b border-slate-100 hover:brightness-95 cursor-pointer">
           <td class="px-4 py-3"><span class="pill bg-emerald-100 text-emerald-700"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> Scheduled</span></td>
           <td class="px-4 py-3 font-medium text-slate-900">John Smith</td>
           <td class="px-4 py-3 text-slate-700">Veneer</td>

@@ -3,6 +3,14 @@ client.md
 ui-proposal.md
 questions.md
 
+# Windows desktop app source (private — public repo only hosts the HTML preview)
+app/
+tests/
+run.py
+requirements.txt
+build.spec
+*.iss
+
 # Python (for upcoming app build)
 __pycache__/
 *.pyc

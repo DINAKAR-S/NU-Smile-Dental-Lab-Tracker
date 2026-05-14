@@ -1,0 +1,35 @@
+# Internal planning docs (not for public repo)
+client.md
+ui-proposal.md
+questions.md
+
+# Python (for upcoming app build)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+*.spec.bak
+
+# SQLite local DB / backups
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+backups/
+
+# OS / IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment
+.env
+.env.local
